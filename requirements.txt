@@ -1,0 +1,1 @@
+pytest>=7.0 # вот тесты (tests/test_models.py, tests/test_storage.py) используют pytest — это сторонняя библиотека, её надо доустановить. requirements.txt фиксирует эту зависимость.

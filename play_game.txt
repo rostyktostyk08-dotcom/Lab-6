@@ -1,0 +1,95 @@
+pip install -r requirements.txt
+python main.py
+python -m pytest tests -v
+
+Лабиринт Минотавра. Найдите меч и выйдите. Команды: help.
+Вы у входа в лабиринт. Стены покрыты мхом.
+
+> help
+help, look, go <north/south/east/west>, take <предмет>,
+stats, visited, save, load, exit
+
+> look
+Вы у входа в лабиринт. Стены покрыты мхом.
+
+> stats
+Комната: start
+Посещено: 1
+Инвентарь: пусто
+Минотавр побеждён: False
+
+> visited
+Посещённые:
+ - start
+Непосещённые: corridor1, corridor2, trap, hall, exit
+Выходы: north
+
+> go south
+Туда нельзя идти.
+
+> go north
+Длинный коридор. Паутина свисает с потолка.
+
+> go east
+Перекрёсток.
+Здесь лежит: thread
+
+> take sword
+Здесь нечего брать.
+
+> take thread
+Вы взяли: thread
+
+> go south
+Минотавр преграждает путь! Без меча вход опасен.
+
+> visited
+Посещённые:
+ - corridor1
+ - corridor2
+ - start
+Непосещённые: trap, hall, exit
+Выходы: west, north, south
+
+> go north
+Опасное место. На полу блестит меч.
+Здесь лежит: sword
+
+> take sword
+Вы взяли: sword
+
+> go south
+Перекрёсток.
+
+> go south
+Огромный зал с колоннами. Здесь Минотавр.
+
+> stats
+Комната: hall
+Посещено: 5
+Инвентарь: sword, thread
+Минотавр побеждён: True
+
+> save
+Сохранено в labyrinth_save.json
+
+> load
+Загружено.
+Огромный зал с колоннами. Здесь Минотавр.
+
+> visited
+Посещённые:
+ - corridor1
+ - corridor2
+ - hall
+ - start
+ - trap
+Непосещённые: exit
+Выходы: west, east
+
+> go east
+Выход из лабиринта. Дневной свет слепит глаза.
+Победа! Вы вышли из лабиринта Минотавра.
+
+> exit
+Вы покинули лабиринт.

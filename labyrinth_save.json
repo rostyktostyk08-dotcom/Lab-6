@@ -1,0 +1,15 @@
+{
+  "current_room": "hall",
+  "inventory": [
+    "sword",
+    "thread"
+  ],
+  "visited": [
+    "corridor1",
+    "corridor2",
+    "hall",
+    "start",
+    "trap"
+  ],
+  "minotaur_defeated": true
+}
