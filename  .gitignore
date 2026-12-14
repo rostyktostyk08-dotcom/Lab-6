@@ -1,41 +1,15 @@
+# PyCharm
+.idea/
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
 # Виртуальные окружения
 venv/
 .venv/
-env/
 
-# Кэш Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-build/
-dist/
-
-# Настройки PyCharm
-.idea/
-
-# pytest / coverage
-.pytest_cache/
-.coverage
-htmlcov/
-
-# Сейвы игры (создаются при запуске, в репозиторий не нужны)
+# Сейвы игры
 labyrinth_save.json
 mansion_save.json
-
-# Логи и мусор ОС
-*.log
-.DS_Store
-Thumbs.db
-
-# По твоей просьбе: не пушим README.
-# (Обычно README оставляют в репозитории — убери эту строку, если передумаешь.)
-README.md
-# Настройки PyCharm
-.idea/
-
-# Кэш Python
-__pycache__/
-*.py[cod]
-
-# Сейв игры (создаётся при запуске, в репозиторий не нужен)
-labyrinth_save.json
